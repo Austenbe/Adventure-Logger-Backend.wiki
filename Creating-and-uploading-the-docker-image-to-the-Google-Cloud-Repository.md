@@ -19,3 +19,5 @@ or
 ## References
 * https://cloud.google.com/artifact-registry/docs/docker/pushing-and-pulling
 * https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows&pivots=dotnet-8-0
+* https://andrewlock.net/why-isnt-my-aspnetcore-app-in-docker-working/
+* https://stackoverflow.com/questions/76498526/http-ports-when-running-asp-net-8-container-in-aks
