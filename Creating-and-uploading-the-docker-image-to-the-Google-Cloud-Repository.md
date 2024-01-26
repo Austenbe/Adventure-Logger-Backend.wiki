@@ -5,13 +5,15 @@
 ## Configure docker to use gcloud authentication for the glcoud repository
 `gcloud auth configure-docker us-central1-docker.pkg.dev`
 ## Create the docker file
+uh
 ##  Create the image
-`dotnet publish --os linux --arch x64 -p:PublishProfile=DefaultContainer -c Release`  
-or  
-`docker build -t counter-image -f Dockerfile .`  
+`docker build -t webserver-image -f Dockerfile .`  
+
+## Run the image locally
+`docker run --rm -p 8000:5000 webserver-image`
 
 ## Tag the image
-`docker tag counter-image us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:test`
+`docker tag webserver-image us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:test`
 
 ## Push the image
 `docker push us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:test`
