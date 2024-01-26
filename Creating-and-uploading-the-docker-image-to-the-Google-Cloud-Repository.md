@@ -6,9 +6,9 @@
 `gcloud auth configure-docker us-central1-docker.pkg.dev`
 ## Create the docker file
 ##  Create the image
-`dotnet publish --os linux --arch x64 -p:PublishProfile=DefaultContainer -c Release`
-or
-`docker build -t counter-image -f Dockerfile .`
+`dotnet publish --os linux --arch x64 -p:PublishProfile=DefaultContainer -c Release`  
+or  
+`docker build -t counter-image -f Dockerfile .`  
 
 ## Tag the image
 `docker tag counter-image us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:test`
