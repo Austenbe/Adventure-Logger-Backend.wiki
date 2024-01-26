@@ -4,6 +4,7 @@
 
 ## Configure docker to use gcloud authentication for the glcoud repository
 `gcloud auth configure-docker us-central1-docker.pkg.dev`
+## Create the docker file
 ##  Create the image
 `docker build -t counter-image -f Dockerfile .`
 
