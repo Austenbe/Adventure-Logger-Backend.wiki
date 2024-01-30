@@ -1,6 +1,6 @@
 ## Creating a local server
 * Install MySQL server 8.0
-* Create the database using the script  
+* Create the database using the script below   
 ``` 
 CREATE SCHEMA `Adventure_logger` ; 
 USE Adventure_logger;
