@@ -16,10 +16,10 @@ Make sure you are in the root of the repository for the rest of these commands
 
 ## Tag the image
 Google needs to know where the image should go and this is done with a tag    
-`docker tag webserver-image us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:test`
+`docker tag webserver-image us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:latest`
 
 ## Push the image
-`docker push us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:test`
+`docker push us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:latest`
 
 ## References
 * https://cloud.google.com/artifact-registry/docs/docker/pushing-and-pulling
