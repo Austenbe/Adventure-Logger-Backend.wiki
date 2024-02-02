@@ -4,6 +4,7 @@ This will be broken down into two parts.
 
 
 ## **A) User Facing Documentation**
+### [User's Log-In Page Documentation](https://github.com/KiwiLemons/Adventure-Logger-Backend/wiki/Log%E2%80%90In-Page)
 
 ## **B) Technical Documentation**
 ### [User Story Documentation](https://github.com/KiwiLemons/Adventure-Logger/wiki/User-Story-Documentation)
