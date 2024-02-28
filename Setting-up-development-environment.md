@@ -6,8 +6,8 @@
 CREATE SCHEMA `Adventure_logger` ; 
 USE Adventure_logger;
 
-  CREATE TABLE `user` (
-  `user_id` int NOT NULL,
+CREATE TABLE `user` (
+  `user_id` int NOT NULL auto_increment,
   `username` varchar(45) DEFAULT NULL,
   `password` varchar(45) DEFAULT NULL,
   PRIMARY KEY (`user_id`),
@@ -15,7 +15,7 @@ USE Adventure_logger;
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
   CREATE TABLE `route` (
-  `route_id` int NOT NULL,
+  `route_id` int NOT NULL auto_increment,
   `data` json DEFAULT NULL,
   `user_id` int NOT NULL,
   `name` varchar(45) NOT NULL,
