@@ -10,6 +10,12 @@ Colors meaning:
 ## ![#06d100](https://placehold.co/15x15/61d100/61d100.png) Users
 Returns user data for all users
 
+### ![#cad100](https://placehold.co/15x15/cad100/cad100.png) Users
+Creates a user using a username and password  
+Paremeters are:  
+* `username`
+* `password`
+
 ### ![#06d100](https://placehold.co/15x15/61d100/61d100.png) Users/[id]
 Returns the user data for the specific `user_id`
 
