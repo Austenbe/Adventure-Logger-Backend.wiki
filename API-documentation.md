@@ -11,7 +11,7 @@ Colors meaning:
 Returns user data for all users
 
 ### ![#06d100](https://placehold.co/15x15/61d100/61d100.png) Users/[id]
-Returns the user data for the specific user id
+Returns the user data for the specific `user_id`
 
 ## ![#06d100](https://placehold.co/15x15/61d100/61d100.png) Routes
 Returns route data for every route
