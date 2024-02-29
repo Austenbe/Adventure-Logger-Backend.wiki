@@ -1,4 +1,4 @@
-## Creating a development server
+## Creating a development MySQL server
 * Install MySQL server 8.0
 * Set the root password to adventure
 * Create the database using the script below   
