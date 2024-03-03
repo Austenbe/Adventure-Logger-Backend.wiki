@@ -7,9 +7,10 @@ CREATE SCHEMA `Adventure_logger` ;
 USE Adventure_logger;
 
 CREATE TABLE `user` (
-  `user_id` int NOT NULL auto_increment,
+  `user_id` int NOT NULL AUTO_INCREMENT,
   `username` varchar(45) DEFAULT NULL,
   `password` varchar(45) DEFAULT NULL,
+  `profile_picture` varchar(200) DEFAULT NULL,
   PRIMARY KEY (`user_id`),
   UNIQUE KEY `user_id_UNIQUE` (`user_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
@@ -24,4 +25,8 @@ CREATE TABLE `user` (
   KEY `user_id_idx` (`user_id`),
   CONSTRAINT `user_id` FOREIGN KEY (`user_id`) REFERENCES `user` (`user_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+```
+* Seed some data into the server using the script below
+```
+Not done yet
 ```
