@@ -9,6 +9,12 @@ Returns user data for all users
 ### Users/[id]
 Returns the user data for the specific `user_id`
 
+### Users/[id]/following
+Returns the users that the user with id of [id] is following
+
+### Users/[id]/followers
+Returns the users that follow the user with id of [id]
+
 ## Routes
 Returns route data for every route
 
