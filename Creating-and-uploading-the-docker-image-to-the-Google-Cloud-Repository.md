@@ -3,8 +3,8 @@
 * Install Docker
 
 ## Configure docker to use gcloud authentication
-In order to upload your image you need to configure docker to use the gcloud service you just installed to authenticate you. 
-YOU ONLY DO THIS ONCE AFTER YOU INSTALL THE PREREQUISITES 
+In order to upload your image you need to configure docker to use the gcloud service you just installed to authenticate you.  
+**YOU ONLY DO THIS ONCE AFTER YOU INSTALL THE PREREQUISITES**  
 Run the command:  
 `gcloud auth configure-docker us-central1-docker.pkg.dev`
 
