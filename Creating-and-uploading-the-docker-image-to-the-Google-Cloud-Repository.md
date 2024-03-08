@@ -13,6 +13,7 @@ Make sure you are in the root of the repository for the rest of these commands
 `docker build -t webserver-image -f Dockerfile .`  
 
 ## Test the image locally
+only do this if you want
 `docker run --rm -p 8000:5000 webserver-image`
 
 ## Tag the image
