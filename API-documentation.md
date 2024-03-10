@@ -15,6 +15,13 @@ Returns the users that the user with id of [id] is following
 ### Users/[id]/followers
 Returns the users that follow the user with id of [id]
 
+### Users/follow?from=[id]&to=[id]
+Makes a follow from a user with [id] to another user with a different [id]
+Responds with 202 when it it successful and 400 if there is an error
+
+### Users/unfollow?from=[id]&to=[id]
+Same as follow
+
 ## Routes
 Returns route data for every route
 
