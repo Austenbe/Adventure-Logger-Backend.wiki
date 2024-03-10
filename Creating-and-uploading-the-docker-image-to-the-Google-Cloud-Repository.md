@@ -9,8 +9,10 @@ Run the command:
 `gcloud auth configure-docker us-central1-docker.pkg.dev`
 
 ## Commands
+**Make sure you are in the root of the repository for all these commands**   
+
 ###  Create the image
-Make sure you are in the root of the repository for the rest of these commands    
+This creates the docker container image 
 `docker build -t webserver-image -f Dockerfile .`  
 
 ### Test the image locally
@@ -22,9 +24,11 @@ Google needs to know where the image should go and this is done with a tag
 `docker tag webserver-image us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:latest`
 
 ### Push the image
+This uploads the image to Google image storage
 `docker push us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:latest`
 
 ### Deploy the image
+This tells google to deploy the just uploaded image to the internet
 `gcloud run deploy webserver-image --image=us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:latest --region=us-central1`
 
 ## References
