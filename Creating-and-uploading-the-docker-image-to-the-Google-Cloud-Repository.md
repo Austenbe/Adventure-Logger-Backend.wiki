@@ -2,26 +2,30 @@
 * Install then setup Google CLI with `gcloud init`
 * Install Docker
 
-## Configure docker to use gcloud authentication
+### Configure docker to use gcloud authentication
 In order to upload your image you need to configure docker to use the gcloud service you just installed to authenticate you.  
 **YOU ONLY DO THIS ONCE AFTER YOU INSTALL THE PREREQUISITES**  
 Run the command:  
 `gcloud auth configure-docker us-central1-docker.pkg.dev`
 
-##  Create the image
+## Commands
+###  Create the image
 Make sure you are in the root of the repository for the rest of these commands    
 `docker build -t webserver-image -f Dockerfile .`  
 
-## Test the image locally
+### Test the image locally
 only do this if you want  
 `docker run --rm -p 8000:5000 webserver-image`
 
-## Tag the image
+### Tag the image
 Google needs to know where the image should go and this is done with a tag    
 `docker tag webserver-image us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:latest`
 
-## Push the image
+### Push the image
 `docker push us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:latest`
+
+### Deploy the image
+`gcloud run deploy webserver-image --image=us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:latest`
 
 ## References
 * https://cloud.google.com/artifact-registry/docs/docker/pushing-and-pulling
