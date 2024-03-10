@@ -25,7 +25,7 @@ Google needs to know where the image should go and this is done with a tag
 `docker push us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:latest`
 
 ### Deploy the image
-`gcloud run deploy webserver-image --image=us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:latest`
+`gcloud run deploy webserver-image --image=us-central1-docker.pkg.dev/adventure-logger-408520/webserver/test-image:latest --region=us-central1`
 
 ## References
 * https://cloud.google.com/artifact-registry/docs/docker/pushing-and-pulling
