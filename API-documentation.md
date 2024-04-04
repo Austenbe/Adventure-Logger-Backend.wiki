@@ -33,7 +33,8 @@ Returns data for the route with the corresponding `route_id`
 Creates a user using a username and password  
 Paremeters are:  
 * `username`
-* `password`  
+* `password`
+
 Returns are 400 Bad Request with the message "User already exists with that name" when that occurs.
 
 ## Routes
