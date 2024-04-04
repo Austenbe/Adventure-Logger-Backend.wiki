@@ -34,6 +34,7 @@ Creates a user using a username and password
 Paremeters are:  
 * `username`
 * `password`
+Returns are 400 Bad Request with the message "User already exists with that name" when that occurs.
 
 ## Routes
 Add route data to a specified route  
